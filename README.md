@@ -19,6 +19,7 @@
 
 | | Result / Kết quả |
 |---|---|
+| Sales vs real demand (stockouts hide demand) <br> *Số bán so với nhu cầu thật* | Sales are **16.6% below** real demand → after correction **2.9% below** ([Task 1](task1_data_quality/)) |
 | Forecast error, Tết 2026 back-test <br> *Sai số dự báo thử Tết 2026* | _after Task 3_ |
 | Inventory change with new Min–Max <br> *Tồn kho thay đổi khi áp dụng Min–Max mới* | _after Task 4_ |
 | Waste (expired goods) change <br> *Hàng hủy thay đổi* | _after Task 6_ |
@@ -57,4 +58,4 @@
 
 ## Author / Tác giả
 
-**Bùi Huỳnh Đức Trung** · [LinkedIn](https://www.linkedin.com/in/trungbui011/) · [e-mail](ductrung3300754@gmail.com)
+**Bùi Huỳnh Đức Trung** · [LinkedIn](https://www.linkedin.com/in/trungbui011/) · ductrung3300754@gmail.com
