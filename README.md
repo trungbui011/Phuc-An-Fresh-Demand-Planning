@@ -57,4 +57,4 @@
 
 ## Author / Tác giả
 
-_(Tên anh) – (link LinkedIn) – (email)_
+**Bùi Huỳnh Đức Trung** · [LinkedIn](https://www.linkedin.com/in/trungbui011/) · [e-mail](ductrung3300754@gmail.com)
