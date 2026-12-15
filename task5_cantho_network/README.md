@@ -4,11 +4,11 @@
 
 ## Result / Kết quả
 
-**Not now. Keep the cross-dock. Under the base assumptions an own warehouse costs more at every size from 6 to 30 stores, and the gap grows with more stores.
-The decision does not depend on the number of stores. It depends on two things: how much extra waste the warehouse causes, and how much fresh produce it can buy locally.**
-*Chưa nên mở kho riêng. Quyết định không phụ thuộc số cửa hàng, mà phụ thuộc hàng hủy thêm và tỉ lệ mua rau trái tại chỗ.*
+The cross-dock should be kept for now, because under the base assumptions an own warehouse in Cần Thơ costs more at every size from 6 to 30 stores and the gap gets larger as the number of stores grows. The decision depends less on the number of stores and more on two things, which are how much extra waste the warehouse creates and how much fresh produce it can buy directly in the Mekong Delta.
 
-Volume today: about **1,710 kg per store per day** (6 stores, Oct–Dec 2026), 99% fresh goods, 84% vegetables and fruit.
+*Nên giữ điểm trung chuyển, vì với các giả định cơ sở thì kho riêng đắt hơn ở mọi quy mô từ 6 đến 30 cửa hàng. Quyết định phụ thuộc vào mức hủy thêm và tỉ lệ rau trái mua được tại chỗ nhiều hơn là số cửa hàng.*
+
+The Cần Thơ stores currently need about 1,710 kg per store per day (October to December 2026), of which 99% are fresh goods and 84% are vegetables and fruit.
 
 | Stores | A. Cross-dock (VND/kg) | B. Own warehouse (VND/kg) | B − A (million VND/day) |
 |---:|---:|---:|---:|
@@ -20,39 +20,29 @@ Volume today: about **1,710 kg per store per day** (6 stores, Oct–Dec 2026), 9
 
 ![Cần Thơ](../images/task5_cantho.png)
 
-**Why the usual logic ("more stores → own warehouse") does not work here:**
-- An own warehouse saves money by **filling trucks better**. But Cần Thơ already sends about 10 tonnes a day, so trucks are already full every night. There is almost nothing to save.
-- Goods wait 1–2 more days in a warehouse. With 99% fresh goods worth about 46,000 VND/kg, **2% extra waste costs more than all the trucks saved**.
-- The step shape of the lines comes from whole trucks: 9 tonnes needs 2 trucks, so does 16 tonnes.
+An own warehouse usually saves money by filling trucks better, but Cần Thơ already receives about 10 tonnes a day, so the trucks are already full every night and there is little to save. At the same time goods wait one or two more days in the warehouse, and with 99% fresh goods worth about 46,000 VND/kg, an extra waste of 2% costs more than the transport that is saved. The step shape of the lines comes from counting whole trucks, since 9 tonnes and 16 tonnes both need two trucks.
 
-**What would change the answer** (B − A at 15 stores, million VND/day):
-
-| Scenario | B − A |
+| Scenario at 15 stores | B − A (million VND/day) |
 |---|---:|
 | Base | +18.9 |
-| Fuel +25% (like the 2026 Hormuz period) | +17.5 |
+| Fuel +25%, as in the 2026 Hormuz period | +17.5 |
 | Extra waste 1% instead of 2% | +7.1 |
-| Buy 30% of vegetables + fruit from Mekong Delta farms | +9.2 |
-| **All three together** | **−6.0** |
+| 30% of vegetables and fruit bought from Mekong Delta farms | +9.2 |
+| All three together | −6.0 |
 
 ## Decision / Đề xuất
 
-- **Keep the cross-dock** for 2027, including the Tết peak.
-- Re-open the question **only if** the chain can (1) buy a large share of vegetables and fruit directly from Mekong Delta farms, and (2) keep fresh goods in the warehouse less than 1 day. Test (1) first: it is cheap to try with a few suppliers.
-- Fuel price alone does not change the decision.
+The chain should keep the cross-dock for 2027, including the Tết peak, and look at an own warehouse again only when it can buy a large share of vegetables and fruit directly from Mekong Delta farms and keep fresh goods in the warehouse for less than one day. The first point can be tested at low cost with a few local suppliers, while fuel price alone does not change the decision.
 
 ## How / Cách làm
 
-1. Measure volume, fresh share and value per kg from the Cần Thơ data (Task 1 estimated demand).
-2. Price the trucks, rent and staff from public price lists and job ads (sources in the Excel file).
-3. Build a cost model with **live formulas**: every assumption is a blue cell. Cost per day and per kg for 6 – 30 stores.
-4. Test the three levers a manager can argue about: fuel, extra waste, local buying.
+Volume, fresh share and value per kg were measured from the Cần Thơ data using the estimated demand of Task 1. Truck prices, rent and salaries were taken from public price lists and job ads, and the sources are written next to each number in the Excel file. The cost model uses live formulas with every assumption in a blue cell, so a manager can change a number and see the new result for 6 to 30 stores, and three levers were tested: fuel price, extra waste and local buying.
 
 ## Files
 
 | File | |
 |---|---|
-| [task5_cantho_network.ipynb](task5_cantho_network.ipynb) | notebook: volume from data, same model in Python, charts |
-| [cantho_kho_rieng.xlsx](cantho_kho_rieng.xlsx) | **cost model with live formulas**: change any blue cell, results and chart update |
+| [task5_cantho_network.ipynb](task5_cantho_network.ipynb) | Notebook with the volume from the data, the same model in Python and the charts |
+| [cantho_kho_rieng.xlsx](cantho_kho_rieng.xlsx) | Cost model with live formulas, where changing a blue cell updates the results and the chart |
 
 [← Back to main page](../README.md)

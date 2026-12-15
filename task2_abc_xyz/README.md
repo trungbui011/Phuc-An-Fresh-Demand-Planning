@@ -4,11 +4,11 @@
 
 ## Result / Kết quả
 
-**23 products (AX) bring 43% of revenue and are easy to predict: they get the highest service level target.
-34 short-life C products carry the highest waste risk.**
-*23 mã AX tạo 43% doanh thu và dễ dự báo, được đặt mức có hàng cao nhất. 34 mã nhóm C hạn ngắn có rủi ro hủy cao nhất.*
+The 150 products were grouped by revenue (ABC) and by how stable their daily demand is (XYZ), and the 23 AX products, which sell a lot and are easy to predict, make 43% of revenue in 2026, so they get the highest service level target of 98%. On the other side there are 34 C products with a shelf life of 3 days or less, mostly vegetables, and for these products the main risk is waste rather than stockout, so they should be ordered in small amounts every day.
 
-| | Products | % of products | % of revenue 2026 |
+*150 mã được chia theo doanh thu (ABC) và độ ổn định (XYZ). 23 mã AX tạo 43% doanh thu nên được đặt mức có hàng cao nhất là 98%, còn 34 mã nhóm C có hạn ngắn thì rủi ro chính là hủy hàng nên đặt ít và đặt thường xuyên.*
+
+| Class | Products | Share of products | Share of revenue 2026 |
 |---|---:|---:|---:|
 | A | 58 | 39% | 80% |
 | B | 50 | 33% | 15% |
@@ -18,36 +18,29 @@
 
 ![Matrix](../images/task2_matrix.png)
 
-- ABC is less extreme than the usual "20% of products = 80% of revenue", because the 150 products are already the best sellers of the chain.
-- No product is CX: small products are also the least stable.
-- 82 of 150 products have a different class in at least one area, mostly one step (A↔B or B↔C). 3 products are A in HCMC inner city but only C in Cần Thơ.
+The split is less extreme than the usual rule that 20% of products make 80% of revenue, because the 150 products in the data are already the best sellers of the chain. There is no CX product, since the products that sell little are also the least stable, which is normal when a product sells only a few units a day. The class can also change by area, as 82 of 150 products have a different class in at least one area, mostly by one step, and 3 products are A in HCMC inner city but only C in Cần Thơ.
 
 ## Decision / Đề xuất
 
 | Cell | Service level target | How to manage |
 |---|---:|---|
-| AX | 98% | Never run out. Forecast carefully, review weekly |
+| AX | 98% | Should not run out, so the forecast is reviewed every week |
 | AY, BX | 97% | |
-| AZ, BY, CX | 95% | AZ: big but unstable → check promotions and events with Sales before ordering |
+| AZ, BY, CX | 95% | AZ products are big but unstable, so promotions and events are checked with Sales before ordering |
 | BZ, CY | 92% | |
-| CZ | 90% | Small, unstable → order little and often |
+| CZ | 90% | Small and unstable, so they are ordered in small amounts and often |
 
-- Use these targets in Task 4 (safety stock).
-- For the 34 short-life C products: no big safety stock, small daily orders. Main risk is waste, not stockout.
-- Set Min–Max by area, not chain-wide, especially for Cần Thơ.
+These targets are used in Task 4 to calculate safety stock, and the short-life C products should not have a large safety stock. Min–Max should also be set by area and not for the whole chain, especially for Cần Thơ.
 
 ## How / Cách làm
 
-1. **ABC:** revenue 2026 = estimated demand (Task 1) × price. Sort, add up, cut at 80% and 95%.
-2. **XYZ:** coefficient of variation (CV) of daily demand per store, Tết period removed. Median across stores. X ≤ 0.5, Y 0.5–0.8, Z > 0.8.
-3. Combine into 9 cells, set a service level target for each.
-4. Add shelf life and compare classes by area.
+Revenue for 2026 was calculated from the estimated demand of Task 1 multiplied by the selling price, so that products which often run out are not pushed down the list. Products were sorted by revenue and cut at 80% and 95% of the running total. Stability was measured by the coefficient of variation of daily demand for each store, without the Tết period because Tết happens every year and can be planned, and the median across stores was used, with X up to 0.5, Y from 0.5 to 0.8 and Z above 0.8.
 
 ## Files
 
 | File | |
 |---|---|
-| [task2_abc_xyz.ipynb](task2_abc_xyz.ipynb) | notebook |
-| [phan_loai_abc_xyz.xlsx](phan_loai_abc_xyz.xlsx) | Excel for the warehouse team: how to read, matrix, every product, class by area |
+| [task2_abc_xyz.ipynb](task2_abc_xyz.ipynb) | Notebook |
+| [phan_loai_abc_xyz.xlsx](phan_loai_abc_xyz.xlsx) | Excel file for the warehouse team with a guide, the matrix, every product and the class by area |
 
 [← Back to main page](../README.md)
