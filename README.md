@@ -21,8 +21,8 @@
 |---|---|
 | Sales vs real demand (stockouts hide demand) <br> *Số bán so với nhu cầu thật* | Sales are **16.6% below** real demand → after correction **2.9% below** ([Task 1](task1_data_quality/)) |
 | Products that matter most <br> *Mã quan trọng nhất* | **23 AX products = 43% of revenue**, target 98% on shelf ([Task 2](task2_abc_xyz/)) |
-| Forecast error, Tết 2026 back-test <br> *Sai số dự báo thử Tết 2026* | **6.7%** on Tết weeks (moving average: 21%) → Tết 2027 forecast: **+37%**, of which +23% from new stores ([Task 3](task3_forecast_tet2027/)) |
-| Inventory change with new Min–Max <br> *Tồn kho thay đổi khi áp dụng Min–Max mới* | _after Task 4_ |
+| Forecast error, Tết 2026 back-test <br> *Sai số dự báo thử Tết 2026* | **6.7%** on Tết weeks (moving average: 21%); demand sensing cuts 7-day error to **5.3%**. Tết 2027 forecast: **+37%**, of which +23% from new stores ([Task 3](task3_forecast_tet2027/)) |
+| New Min–Max vs old "same days for every product" rule, Tết 2026 simulation <br> *Min–Max mới so với cách cũ* | Lost sales **−35%** (Tết weeks: −57%), fill rate 95.8% → **97.2%**, waste + lost sales **−16%**, stock +10% ([Task 4](task4_safety_stock_minmax/)) |
 | Waste (expired goods) change <br> *Hàng hủy thay đổi* | _after Task 6_ |
 | Cần Thơ: stores needed before a local warehouse pays off <br> *Cần Thơ: bao nhiêu cửa hàng thì nên mở kho riêng* | _after Task 5_ |
 
