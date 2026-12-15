@@ -24,7 +24,7 @@
 | Forecast error, Tết 2026 back-test <br> *Sai số dự báo thử Tết 2026* | **6.7%** on Tết weeks (moving average: 21%); demand sensing cuts 7-day error to **5.3%**. Tết 2027 forecast: **+37%**, of which +23% from new stores ([Task 3](task3_forecast_tet2027/)) |
 | New Min–Max vs old "same days for every product" rule, Tết 2026 simulation <br> *Min–Max mới so với cách cũ* | Lost sales **−35%** (Tết weeks: −57%), fill rate 95.8% → **97.2%**, waste + lost sales **−16%**, stock +10% ([Task 4](task4_safety_stock_minmax/)) |
 | Waste (expired goods) change <br> *Hàng hủy thay đổi* | _after Task 6_ |
-| Cần Thơ: stores needed before a local warehouse pays off <br> *Cần Thơ: bao nhiêu cửa hàng thì nên mở kho riêng* | _after Task 5_ |
+| Cần Thơ: own warehouse or cross-dock? <br> *Cần Thơ: mở kho riêng hay trung chuyển?* | **Keep the cross-dock**: own warehouse costs more at 6–30 stores. It only wins if waste stays low **and** ~30%+ of produce is bought locally ([Task 5](task5_cantho_network/)) |
 
 ## The 7 tasks / 7 việc
 
