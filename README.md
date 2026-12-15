@@ -21,7 +21,7 @@
 |---|---|
 | Sales vs real demand (stockouts hide demand) <br> *Số bán so với nhu cầu thật* | Sales are **16.6% below** real demand → after correction **2.9% below** ([Task 1](task1_data_quality/)) |
 | Products that matter most <br> *Mã quan trọng nhất* | **23 AX products = 43% of revenue**, target 98% on shelf ([Task 2](task2_abc_xyz/)) |
-| Forecast error, Tết 2026 back-test <br> *Sai số dự báo thử Tết 2026* | _after Task 3_ |
+| Forecast error, Tết 2026 back-test <br> *Sai số dự báo thử Tết 2026* | **6.7%** on Tết weeks (moving average: 21%) → Tết 2027 forecast: **+37%**, of which +23% from new stores ([Task 3](task3_forecast_tet2027/)) |
 | Inventory change with new Min–Max <br> *Tồn kho thay đổi khi áp dụng Min–Max mới* | _after Task 4_ |
 | Waste (expired goods) change <br> *Hàng hủy thay đổi* | _after Task 6_ |
 | Cần Thơ: stores needed before a local warehouse pays off <br> *Cần Thơ: bao nhiêu cửa hàng thì nên mở kho riêng* | _after Task 5_ |
@@ -40,22 +40,36 @@
 
 ## Repository / Cấu trúc
 
+| Folder | What it does / Làm gì | Needs / Cần chạy trước |
+|---|---|---|
+| [`data/`](data/) | Data notes, assumptions, small samples. Full data in Releases | – |
+| [`task1_data_quality/`](task1_data_quality/) | Clean the sales data, estimate demand hidden by stockouts | raw data |
+| [`task2_abc_xyz/`](task2_abc_xyz/) | Group products by value and stability, set service levels | Task 1 |
+| [`task3_forecast_tet2027/`](task3_forecast_tet2027/) | Forecast Tết 2027 by area × product group | Task 1 |
+| [`task4_safety_stock_minmax/`](task4_safety_stock_minmax/) | Safety stock and Min–Max per store | Task 1, 2, 3 |
+| [`task5_cantho_network/`](task5_cantho_network/) | Cần Thơ: cross-dock or own warehouse | Task 1 |
+| [`task6_near_expiry/`](task6_near_expiry/) | Rules for products close to expiry | Task 4 |
+| [`task7_dashboard/`](task7_dashboard/) | Power BI dashboard | Task 1–6 |
+| [`images/`](images/) | Charts used in the README files | – |
+
 ```
-├── data/            data notes, sample files (full data in Releases)
-├── task1_ ... task7_  one folder per task: README, notebook, outputs
-└── images/          charts and screenshots
+raw data → Task 1 (clean) ─┬→ Task 2 (ABC/XYZ) ─┐
+                           ├→ Task 3 (forecast) ┴→ Task 4 (Min–Max) → Task 6 (near expiry)
+                           └→ Task 5 (Cần Thơ)
+                                      all outputs → Task 7 (dashboard)
 ```
 
-## How to run / Cách chạy
+## How to run / Cách chạy thử
 
 1. Download the data zip from **Releases**, unzip into `data/raw/`.
-2. Create the environment:
+2. Create the environment (Windows):
    ```
    py -m venv .venv
    .venv\Scripts\activate
    pip install -r requirements.txt
    ```
-3. Open the notebook in each task folder, run from top to bottom.
+3. Run the notebooks **in order**: Task 1 → 2 → 3 → 4 → 5 → 6. Each notebook saves its output in `data/processed/` for the next one.
+   In VS Code: open the `.ipynb` file → Select Kernel → `.venv` → Run All.
 
 ## Author / Tác giả
 
