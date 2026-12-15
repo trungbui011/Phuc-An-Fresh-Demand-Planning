@@ -23,7 +23,7 @@
 | Products that matter most <br> *Mã quan trọng nhất* | **23 AX products = 43% of revenue**, target 98% on shelf ([Task 2](task2_abc_xyz/)) |
 | Forecast error, Tết 2026 back-test <br> *Sai số dự báo thử Tết 2026* | **6.7%** on Tết weeks (moving average: 21%); demand sensing cuts 7-day error to **5.3%**. Tết 2027 forecast: **+37%**, of which +23% from new stores ([Task 3](task3_forecast_tet2027/)) |
 | New Min–Max vs old "same days for every product" rule, Tết 2026 simulation <br> *Min–Max mới so với cách cũ* | Lost sales **−35%** (Tết weeks: −57%), fill rate 95.8% → **97.2%**, waste + lost sales **−16%**, stock +10% ([Task 4](task4_safety_stock_minmax/)) |
-| Waste (expired goods) change <br> *Hàng hủy thay đổi* | _after Task 6_ |
+| Waste of fresh goods, smart near-expiry rule <br> *Hàng hủy với quy tắc hàng cận date* | Waste **−29%** (9.4% → 6.8% of goods bought), gross profit **+4.7 billion VND** in 3 months; "always 30% off" loses 3.9 billion ([Task 6](task6_near_expiry/)) |
 | Cần Thơ: own warehouse or cross-dock? <br> *Cần Thơ: mở kho riêng hay trung chuyển?* | **Keep the cross-dock**: own warehouse costs more at 6–30 stores. It only wins if waste stays low **and** ~30%+ of produce is bought locally ([Task 5](task5_cantho_network/)) |
 
 ## The 7 tasks / 7 việc
